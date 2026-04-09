@@ -585,11 +585,3 @@ $$\mathbf{F}' = \mathbf{M}_s\left(\mathbf{M}_c(\mathbf{F}) \otimes \mathbf{F}\ri
 - Tan, M., & Le, Q. (2019). *EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks*. ICML 2019.
 
 ---
-
-<div align="center">
-
-**Built for precision agriculture. Grounded in rigorous mathematics. Trusted by design.**
-
-*If you find this repository useful, please consider giving it a ⭐*
-
-</div>
