@@ -1,0 +1,36 @@
+project_name: "Plant-Disease-XAI"
+seed: 42
+
+paths:
+  raw_data: "data/raw/plantdoc"
+  splits: "data/splits/plantdoc_split"
+  checkpoints: "outputs/checkpoints"
+  logs: "outputs/logs"
+  xai_results: "outputs/xai"
+
+data:
+  img_size: 384                # INCREASED from 224 for "HD Vision" on tiny lesions
+  batch_size: 16               # Reduced for memory safety at 384 res
+  num_workers: 2 
+  val_split_size: 0.15
+
+model_stage: "b3"
+
+model:
+  num_classes: 27
+  pretrained: true
+  dropout: 0.4                 
+
+train:
+  lr: 0.0002                   # INCREASED from 0.00001 to escape local minima
+  epochs: 80                   # Extended to allow for resolution scaling
+  patience: 15                 
+  weight_decay: 0.05           # HEAVY regularization to prevent overfitting
+
+training:
+  use_focal_loss: true
+  mixup_alpha: 0.2     
+  label_smoothing: 0.1 
+
+xai:
+  target_layer: -2             # Using -1 for most stable B3 explanations
