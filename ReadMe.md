@@ -575,21 +575,6 @@ $$\mathbf{F}' = \mathbf{M}_s\left(\mathbf{M}_c(\mathbf{F}) \otimes \mathbf{F}\ri
 
 </details>
 
----
-
-## 📖 Citation
-
-If this work contributes to your research, please cite:
-
-```bibtex
-@misc{edl_plant_disease_2024,
-  title     = {Evidential Deep Learning with Dual Attention for Faithful
-               Explainable AI in Plant Disease Diagnosis},
-  author    = {Your Name},
-  year      = {2024},
-  url       = {https://github.com/Kishore-AG/Plant-Disease-XAI},
-  note      = {Plant-Disease-XAI}
-}
 ```
 
 **Key references this work builds upon:**
