@@ -10,7 +10,7 @@
 
 *A mathematically rigorous framework for uncertainty-aware, spatially faithful plant disease classification using Evidential Deep Learning and Dual Attention.*
 
-[📖 Paper](#) · [🌐 Live Demo](#) · [📊 Results](#-results--benchmarks) · [🚀 Quick Start](#-installation)
+· [📊 Results](#-results--benchmarks) · [🚀 Quick Start](#-installation)
 
 ---
 
